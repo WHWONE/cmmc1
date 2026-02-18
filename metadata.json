@@ -1,0 +1,5 @@
+{
+  "name": "C-Major Melody Composer",
+  "description": "A smart music composition tool that generates, visualizes, and exports melodies in C Major using specific music theory rules.",
+  "requestFramePermissions": []
+}
